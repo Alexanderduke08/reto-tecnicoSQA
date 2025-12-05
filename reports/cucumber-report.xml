@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<testsuite failures="3" skipped="0" name="cucumber-js" time="101.05351269100001" tests="3">
+  <testcase classname="Agendamiento de viaje espacial" name="Agendar un viaje espacial exitosamente" time="34.925960496">
+    <failure type="Error" message="function timed out, ensure the promise resolves within 30000 milliseconds"><![CDATA[Error: function timed out, ensure the promise resolves within 30000 milliseconds
+    at Timeout.<anonymous> (C:\Users\EDUQUEC\Documents\ret\node_modules\@cucumber\cucumber\src\time.ts:52:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7)]]></failure>
+    <system-out><![CDATA[Given el usuario está en la página de reservas............................passed
+When el usuario busca un viaje desde "Earth" hasta "Mars" con fecha de ...failed
+And el usuario selecciona el destino "Mars Explorer".....................skipped
+And el usuario completa el formulario con nombre "Juan Pérez", email "...skipped
+Then el usuario debería ver el mensaje de confirmación "Destination Bo...skipped]]></system-out>
+  </testcase>
+  <testcase classname="Agendamiento de viaje espacial" name="Agendar un viaje espacial exitosamente [1]" time="33.311031598999996">
+    <failure type="Error" message="function timed out, ensure the promise resolves within 30000 milliseconds"><![CDATA[Error: function timed out, ensure the promise resolves within 30000 milliseconds
+    at Timeout.<anonymous> (C:\Users\EDUQUEC\Documents\ret\node_modules\@cucumber\cucumber\src\time.ts:52:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7)]]></failure>
+    <system-out><![CDATA[Given el usuario está en la página de reservas............................passed
+When el usuario busca un viaje desde "Moon" hasta "Venus" con fecha de ...failed
+And el usuario selecciona el destino "Venus Adventure"...................skipped
+And el usuario completa el formulario con nombre "María García", email...skipped
+Then el usuario debería ver el mensaje de confirmación "Destination Bo...skipped]]></system-out>
+  </testcase>
+  <testcase classname="Agendamiento de viaje espacial" name="Validar formato de teléfono incorrecto" time="32.816520596">
+    <failure type="Error" message="function timed out, ensure the promise resolves within 30000 milliseconds"><![CDATA[Error: function timed out, ensure the promise resolves within 30000 milliseconds
+    at Timeout.<anonymous> (C:\Users\EDUQUEC\Documents\ret\node_modules\@cucumber\cucumber\src\time.ts:52:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7)]]></failure>
+    <system-out><![CDATA[Given el usuario está en la página de reservas............................passed
+When el usuario busca un viaje desde "Earth" hasta "Mars" con fecha de ...failed
+And el usuario selecciona el destino "Mars Explorer".....................skipped
+And el usuario completa el formulario con nombre "Test User", email "t...skipped
+Then el usuario debería ver un mensaje de error indicando teléfono inv...skipped]]></system-out>
+  </testcase>
+</testsuite>

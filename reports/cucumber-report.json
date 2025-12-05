@@ -1,0 +1,292 @@
+[
+  {
+    "description": "  Como usuario de Space & Beyond\n  Quiero agendar un viaje espacial\n  Para poder viajar a mi destino deseado",
+    "elements": [
+      {
+        "description": "",
+        "id": "agendamiento-de-viaje-espacial;agendar-un-viaje-espacial-exitosamente",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Agendar un viaje espacial exitosamente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 688770199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "el usuario está en la página de reservas",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3573052399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "el usuario busca un viaje desde \"Earth\" hasta \"Mars\" con fecha de salida \"2025-06-15\" y regreso \"2025-06-30\" para 2 adultos y 1 niños",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:67"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30013435599,
+              "error_message": "Error: function timed out, ensure the promise resolves within 30000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\EDUQUEC\\Documents\\ret\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:605:17)\n    at processTimers (node:internal/timers:541:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "el usuario selecciona el destino \"Mars Explorer\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:94"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "el usuario completa el formulario con nombre \"Juan Pérez\", email \"juan.perez@email.com\", SSN \"123-45-6789\", teléfono \"+17871234567\" y código promocional \"PROMO2025\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:108"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "el usuario debería ver el mensaje de confirmación \"Destination Booked\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:133"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 650702299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "agendamiento-de-viaje-espacial;agendar-un-viaje-espacial-exitosamente",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Agendar un viaje espacial exitosamente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 769703900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "el usuario está en la página de reservas",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2047889100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "el usuario busca un viaje desde \"Moon\" hasta \"Venus\" con fecha de salida \"2025-07-01\" y regreso \"2025-07-15\" para 1 adultos y 0 niños",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:67"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30009731600,
+              "error_message": "Error: function timed out, ensure the promise resolves within 30000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\EDUQUEC\\Documents\\ret\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:605:17)\n    at processTimers (node:internal/timers:541:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "el usuario selecciona el destino \"Venus Adventure\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:94"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "el usuario completa el formulario con nombre \"María García\", email \"maria.garcia@email.com\", SSN \"987-65-4321\", teléfono \"+17879876543\" y código promocional \"SUMMER50\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:108"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "el usuario debería ver el mensaje de confirmación \"Destination Booked\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:133"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 483706999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "agendamiento-de-viaje-espacial;validar-formato-de-teléfono-incorrecto",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Validar formato de teléfono incorrecto",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 475382199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "el usuario está en la página de reservas",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1856743999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "el usuario busca un viaje desde \"Earth\" hasta \"Mars\" con fecha de salida \"2025-06-15\" y regreso \"2025-06-30\" para 1 adultos y 0 niños",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:67"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30002800799,
+              "error_message": "Error: function timed out, ensure the promise resolves within 30000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\EDUQUEC\\Documents\\ret\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:605:17)\n    at processTimers (node:internal/timers:541:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "el usuario selecciona el destino \"Mars Explorer\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:94"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "el usuario completa el formulario con nombre \"Test User\", email \"test@email.com\", SSN \"111-22-3333\", teléfono \"1234567890\" y código promocional \"NONE\"",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:108"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "el usuario debería ver un mensaje de error indicando teléfono inválido",
+            "match": {
+              "location": "features\\step_definitions\\agenda_viaje.steps.ts:150"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 481593599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "agendamiento-de-viaje-espacial",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Agendamiento de viaje espacial",
+    "tags": [],
+    "uri": "features\\agenda_viaje.feature"
+  }
+]

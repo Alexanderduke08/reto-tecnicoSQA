@@ -1,0 +1,36 @@
+{
+  "name": "ret",
+  "version": "1.0.0",
+  "description": "QA Automation Project with Playwright, Cucumber BDD, and Screenplay Pattern",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:ts": "cucumber-js",
+    "test:parallel": "cucumber-js --parallel 2",
+    "test:html": "cucumber-js --format html:reports/cucumber-report.html",
+    "build": "tsc",
+    "clean": "rimraf dist reports",
+    "pretest": "npm run clean && mkdir reports"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "screenplay",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@playwright/test": "^1.49.1",
+    "playwright": "^1.49.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "rimraf": "^5.0.5"
+  }
+}
